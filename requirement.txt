@@ -1,0 +1,7 @@
+requests
+pandas
+datasets
+langchain-chroma
+langchain-ollama
+langchain-core
+ragas
